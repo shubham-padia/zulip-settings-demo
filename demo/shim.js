@@ -7966,21 +7966,18 @@
 
 // A floating "Prompt for coding agent" button at the bottom right. It
 // opens a dialog with a prompt to copy into a coding agent, which
-// says where the demo's files are, what they are and how to run them.
+// points to the public repository of the demo's files and says what
+// they are and how to run them.
 "use strict";
 
 (function () {
     const REPO = "https://github.com/shubham-padia/zulip-settings-demo";
 
     function prompt_text() {
-        const site = window.location.origin;
         return `This is a static demo of a redesign of Zulip's settings pages. It is the real Zulip web app, built for production, running against a fake Zulip server inside the browser. There is no backend: every change is saved only in the browser's local storage.
 
 Where the files are
-- Live site: ${site}
-- Git repository with the same files: ${REPO}
-- List of every file in the site: ${site}/files.txt
-- Script that downloads the site and serves it: ${site}/run-locally.py
+- Git repository: ${REPO}
 
 What the files are
 - index.html: the app page, with the saved server data (the POST /register payload) built in.
@@ -7992,11 +7989,8 @@ What the files are
 - static/images/, static/audio/, static/generated/emoji/, avatar/ and user_avatars/: images, sounds, emoji and avatars.
 
 How to start
-1. Get the files, either:
-   git clone ${REPO} && cd zulip-settings-demo && python3 -m http.server 9970
-   or, without git:
-   curl -fsSL ${site}/run-locally.py | python3 - ${site}
-2. Open http://localhost:9970/ and check that it looks like the live site.
+1. Run: git clone ${REPO} && cd zulip-settings-demo && python3 -m http.server 9970
+2. Open http://localhost:9970/.
 3. Serve the folder at the root of a domain or port, because the app loads its files from absolute paths such as /static/.
 
 Where to make changes
@@ -8053,7 +8047,7 @@ Where to make changes
         const button = document.createElement("button");
         button.type = "button";
         button.id = "zulip-demo-agent-button";
-        button.title = "A prompt that gives a coding agent the demo's files and how to run them";
+        button.title = "A prompt that points a coding agent to the demo's files and how to run them";
         button.innerHTML = `
             <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                 <rect x="1.75" y="2.75" width="12.5" height="10.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>

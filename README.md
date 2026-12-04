@@ -5,8 +5,6 @@ real Zulip web app, built for production, running against a fake
 Zulip server inside the browser. There is no backend: every change
 is saved only in the browser's local storage.
 
-Live site: https://zulip-settings-demo-v2.pages.dev/
-
 This repository holds only the built site, not the Zulip source.
 
 ## Run it locally
@@ -31,7 +29,6 @@ such as `/static/`.
 | `demo/demo.css` | Styles for the demo-only parts: the banner and the floating buttons. |
 | `demo/messages.json`, `demo/locale/` | Sample messages and translations. |
 | `changelog.html` | Before and after screenshots of every change in the redesign. |
-| `files.txt`, `run-locally.py` | A list of every file, and a script that downloads a deployed copy of the site and serves it. |
 | `static/images/`, `static/audio/`, `static/generated/emoji/`, `avatar/`, `user_avatars/` | Images, sounds, emoji and avatars. |
 
 ## Where to make changes
