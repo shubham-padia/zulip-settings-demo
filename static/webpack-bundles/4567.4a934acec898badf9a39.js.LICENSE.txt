@@ -1,0 +1,8 @@
+/*!
+ * jQuery Validation Plugin v1.22.1
+ *
+ * https://jqueryvalidation.org/
+ *
+ * Copyright (c) 2026 Jörn Zaefferer
+ * Released under the MIT license
+ */
